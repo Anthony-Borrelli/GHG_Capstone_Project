@@ -36,7 +36,7 @@ Renewable energy certificates (RECs) and Sacramento's green tariff removed 12,55
 ![Scope 2 location vs market-based](dashboard/images/scope2_market_vs_location.png)
 
 **3. The LED lighting retrofit is working and should be rolled out.**
-Philadelphia and Columbus use 6 to 13% less electricity than the same month in 2024, while the other distribution centres use 2 to 7% more. The gap opened from April, a month after the retrofit.
+Philadelphia and Columbus use 3 to 13% less electricity than the same month in 2024, while the other distribution centres use 2 to 7% more. The gap opened from April, a month after the retrofit.
 *Recommendation:* extend the retrofit to the remaining 11 distribution centres, starting with the highest electricity users (Dallas, Chicago, Phoenix).
 
 ![Lighting retrofit](dashboard/images/lighting_retrofit.png)
